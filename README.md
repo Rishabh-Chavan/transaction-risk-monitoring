@@ -1,18 +1,20 @@
-Transaction Risk Monitoring Using SQL & Excel
+Transaction Risk Monitoring 
 
 ## Project overview
 
 The project aims to highlight potential financial risks from unusual transactions by using Structured Query Language (SQL) and Excel to flag suspicious activity and assess exposure. It is designed to evaluate transaction data against seven distinct statistical and behavioral risk rules, calculate composite risk scores ranging from 10 to 50, classify transactions into risk tiers (Critical, High, Medium, and Low), and aggregate alerts into high-level KPI cards and trend charts.
 
 ## The Problem
+ 
+Compliance and risk teams review thousands of transactions, and most are harmless. The real risk hides in a few patterns:
+ 
+- Cash broken into pieces just under the reporting limit to avoid detection
+- Large or round-number wires to high-risk countries
+- Bursts of activity on a single day
+- Customers moving far more money than their declared profile
+- Customers whose KYC rating is lower than how they actually behave
 
-| Challenges                                           | Practical                                                                               |
-| ---------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| Too much volume to review                            | Thousands of transactions exist, but only a handful are suspicious.                     |
-| Suspicious activity hides in normal-looking behavior | One odd payment is easy to miss; a pattern across several is not.                       |
-| Known limits                                         | A large payment is split into pieces just under a reporting threshold.                  |
-| No clear order of work                               | Every alert appears equally urgent, so serious cases wait.                              |
-| Alerts are noisy and hard to explain                 | An analyst or auditor asks why a transaction was flagged, and there is no clear answer. |
+Reviewing everything by hand is slow, and a flat "amount over X" rule creates too many false alerts. 
 
 ## System Workflow
 
@@ -84,4 +86,4 @@ SQL turns raw transaction rows into a ranked alert list through four layers of v
 
 ## Author
 
-<Anchor target="_blank" href="https://www.linkedin.com/in/rishabh-chavan/">@rishabhchavan11</Anchor>
+<Anchor target="_blank" rishabhchavan11@outlook.com">@RC</Anchor>
