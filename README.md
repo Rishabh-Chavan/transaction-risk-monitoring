@@ -85,5 +85,5 @@ SQL turns raw transaction rows into a ranked alert list through four layers of v
 4. **Publish queryable alerts.** The scored view feeds an `alerts` audit table and reporting views for KPI summaries, rule breakdowns, Top 10 alerts, and highest-risk accounts.&#x20;
 
 ## Author
-
-<Anchor target="_blank" rishabhchavan11@outlook.com">@RC</Anchor>
+ 
+[Rishabh Chavan](mailto:rishabhchavan11@outlook.com)
